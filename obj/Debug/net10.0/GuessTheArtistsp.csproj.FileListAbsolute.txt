@@ -1,0 +1,14 @@
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\bin\Debug\net10.0\GuessTheArtistsp.exe
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\bin\Debug\net10.0\GuessTheArtistsp.deps.json
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\bin\Debug\net10.0\GuessTheArtistsp.runtimeconfig.json
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\bin\Debug\net10.0\GuessTheArtistsp.dll
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\bin\Debug\net10.0\GuessTheArtistsp.pdb
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.AssemblyInfoInputs.cache
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.AssemblyInfo.cs
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.csproj.CoreCompileInputs.cache
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.dll
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\refint\GuessTheArtistsp.dll
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.pdb
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\GuessTheArtistsp.genruntimeconfig.cache
+C:\Users\Nicole A Frimpong\OneDrive\Desktop\GuessTheArtistsp\obj\Debug\net10.0\ref\GuessTheArtistsp.dll
